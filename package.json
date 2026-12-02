@@ -1,0 +1,13 @@
+{
+  "name": "makhmo-snacks-landing",
+  "version": "1.0.0",
+  "description": "Landing page for a fictional DTC roasted-makhana snack brand: A/B/C hero test, flavour quiz, box and subscription builder, margin-guarded first-order and cart-abandonment offers, sampling flow, retail-vs-DTC store locator, launch calendar and GTM brief.",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node scripts/smoke.mjs",
+    "start": "python3 -m http.server 8000"
+  },
+  "license": "MIT",
+  "author": "Yash Sarkar"
+}

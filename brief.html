@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Makhmo positioning, messaging &amp; GTM brief (fictional brand concept)</title>
+<meta name="description" content="Positioning, messaging house, go-to-market plan, offer guardrails, experiment plan and measurement plan for Makhmo, a fictional DTC makhana snack brand in India and Australia. Portfolio project by Yash Sarkar.">
+<link rel="canonical" href="https://yashsarkar1806-creator.github.io/makhmo-snacks-landing/brief.html">
+<meta property="og:title" content="Makhmo GTM brief (fictional brand)">
+<meta property="og:image" content="https://yashsarkar1806-creator.github.io/makhmo-snacks-landing/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--HEADER-->
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept: Makhmo is a <strong>fictional brand</strong> and all prices, stockists and numbers are synthetic. Built by Yash Sarkar · <a href="?debug=1">view with dataLayer inspector</a></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" data-keep-params><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#e2552f"/><circle cx="14" cy="17" r="5" fill="#fff7ea"/><circle cx="24" cy="14" r="4" fill="#fff7ea"/><circle cx="23" cy="25" r="6" fill="#fff7ea"/></svg><span>makhmo</span></a>
+<nav class="nav-links" aria-label="Main"><a href="index.html" data-keep-params>Shop</a><a href="stores.html" data-keep-params>Find in store</a><a href="launch.html" data-keep-params>Launch calendar</a><a href="brief.html" data-keep-params aria-current="page">GTM brief</a></nav>
+<div class="market-switch" role="group" aria-label="Market"><button type="button" data-market-btn="IN">₹ IN</button><button type="button" data-market-btn="AU">A$ AU</button></div>
+</div></header>
+<!--/HEADER-->
+<main id="main" class="brief">
+<section><div class="wrap">
+  <span class="eyebrow">Strategy brief · fictional brand · synthetic numbers</span>
+  <h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Makhmo: positioning, messaging &amp; go-to-market</h1>
+  <p class="lede">How a better-for-you FMCG snack would launch DTC-first in India and Australia, and how this landing page is built to test that plan.</p>
+
+  <h2>1. The consumer problem</h2>
+  <div class="card"><p><strong>Insight:</strong> The 4 pm office or WFH snack is a habit, not a decision. People want the crunch and salt of chips but feel a small pang of guilt afterwards. "Healthy" snacks taste like a compromise, and "makhana" still reads as a fasting food (vrat) or something from grandma's kitchen rather than a modern snack.</p>
+  <p><strong>Job to be done:</strong> "When the afternoon slump hits, give me something crunchy and flavourful that I don't have to justify."</p></div>
+
+  <h2>2. Target audiences</h2>
+  <table><thead><tr><th scope="col">Segment</th><th scope="col">Who</th><th scope="col">Trigger</th><th scope="col">Where we reach them</th></tr></thead><tbody>
+    <tr><td>Metro desk snackers (IN)</td><td>25–38, Bengaluru/Mumbai/Kolkata/Delhi, hybrid workers</td><td>4 pm slump, quick-commerce habit</td><td>Instagram Reels, quick commerce, office pantries</td></tr>
+    <tr><td>Diaspora flavour seekers (AU)</td><td>Indian-origin households in Perth, Sydney, Melbourne</td><td>Missing desi flavours, Indian-grocer trips</td><td>Indian grocers, community creators, Meta</td></tr>
+    <tr><td>Better-for-you switchers (AU)</td><td>Mainstream health-food shoppers</td><td>Swapping out chips, high-protein trend</td><td>Health-food stores, sampling, search</td></tr>
+  </tbody></table>
+
+  <h2>3. Positioning statement</h2>
+  <div class="card"><p>For <strong>snackers who want crunch without the guilt</strong>, Makhmo is the <strong>roasted makhana snack</strong> that delivers <strong>big Indian street-food flavour with more protein and fewer calories than fried chips</strong>, because it's <strong>popped and roasted, never fried</strong>. Unlike plain makhana from the dry-fruit aisle, Makhmo is <strong>flavour-first and made for the snack aisle</strong>.</p></div>
+
+  <h2>4. Messaging house &amp; hero test</h2>
+  <div class="grid3">
+    <div class="card"><h3>A · Protein</h3><p>"The crunch that pulls its weight." Rational: protein and roasted, for goal-driven snackers.</p></div>
+    <div class="card"><h3>B · Swap</h3><p>"Keep the crunch. Lose the fried." Habit substitution aimed at chip buyers. Default CTA goes to the box builder.</p></div>
+    <div class="card"><h3>C · Flavour</h3><p>"Pudina chaat. Peri peri. Gur caramel." Taste-led and desi, with the quiz as the CTA.</p></div>
+  </div>
+  <p class="note">Visitors are bucketed deterministically by a hash of their visitor id (sticky across visits), and <code>?variant=A|B|C</code> forces a variant for QA. Primary metric: box <code>begin_checkout</code> rate per visitor. Secondary: quiz completion and sample requests. Guardrail: offer-redemption rate, so a variant can't "win" just by triggering more discounts.</p>
+
+  <h2>5. Go-to-market</h2>
+  <table><thead><tr><th scope="col">Phase</th><th scope="col">India</th><th scope="col">Australia</th><th scope="col">Exit criterion</th></tr></thead><tbody>
+    <tr><td>0–3 mo · Prove repeat</td><td>DTC boxes + free sampling in 4 metros</td><td>DTC + Indian grocers in Perth/Sydney</td><td>≥ 30% of sample households buy within 30 days (target)</td></tr>
+    <tr><td>3–6 mo · Scale what repeats</td><td>Quick-commerce listing in the top 2 cities</td><td>Health-food stores + tasting weekends</td><td>Blended CAC payback &lt; 3 orders</td></tr>
+    <tr><td>6–12 mo · Retail depth</td><td>Modern trade in metros</td><td>Selective mainstream grocery trial</td><td>Retail rate of sale clears the listing fee</td></tr>
+  </tbody></table>
+  <p>The <a href="stores.html" data-keep-params>store locator</a> makes channel conflict visible: it recommends the shop for 1–3 pouches and the online box when buying in bulk is meaningfully cheaper. Retail partners get the impulse buy and DTC keeps the higher-value replenishment.</p>
+
+  <h2 id="offers">6. Offer &amp; cart-abandonment guardrails</h2>
+  <div class="card">
+    <p>The offer engine only fires on a trigger (exit intent, 45 s idle with a full box, or the "simulate leaving" button), shows <strong>at most one offer per session</strong>, and checks candidates in order: <code>HELLO15</code> (first order) → <code>CRUNCH10</code> → <code>SHIPFREE</code> → <code>EXTRAPOUCH</code>. A candidate is skipped if <strong>contribution margin after the offer falls below 35%</strong> (product cost plus any shipping the brand absorbs) or if <strong>total discount would exceed 30%</strong> once box and subscription discounts are stacked. Abandoned-cart emails go out only with consent: +1 h reminder, +24 h with the offer (if one was eligible), +72 h last call.</p>
+    <p class="note">The live matrix below is computed by the same code the landing page uses (synthetic costs; a recommended 4-flavour mix, first-time buyer, exit-intent trigger).</p>
+    <div style="overflow:auto"><table id="guard-table"><thead><tr><th scope="col">Market</th><th scope="col">Box</th><th scope="col">Subscribe</th><th scope="col">Box total</th><th scope="col">Base discount</th><th scope="col">Offer chosen</th><th scope="col">Margin after</th><th scope="col">Skipped</th></tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <h2>7. Measurement plan (GA4-style dataLayer)</h2>
+  <p>Open any page with <a href="index.html?debug=1">?debug=1</a> to watch events live. UTMs are captured on landing with <strong>first touch kept for good</strong> and last touch updated, and both are attached to <code>sample_request</code> and <code>generate_lead</code>.</p>
+  <table><thead><tr><th scope="col">Event</th><th scope="col">When</th><th scope="col">Key params</th></tr></thead><tbody>
+    <tr><td>page_view</td><td>Every page</td><td>utm_source, utm_campaign, first_touch_source, market</td></tr>
+    <tr><td>experiment_impression</td><td>Hero renders</td><td>experiment_id, variant, angle, forced</td></tr>
+    <tr><td>quiz_complete / quiz_mix_applied</td><td>Flavour finder</td><td>top_match, heat, goal / mix</td></tr>
+    <tr><td>add_to_cart / remove_from_cart / box_size_select</td><td>Box builder</td><td>items, value, box_size</td></tr>
+    <tr><td>subscription_toggle</td><td>Subscribe &amp; save</td><td>subscribe, frequency_weeks</td></tr>
+    <tr><td>view_promotion / select_promotion / offer_suppressed</td><td>Offer engine</td><td>promotion_id, trigger, margin_after / reason</td></tr>
+    <tr><td>begin_checkout</td><td>Checkout click</td><td>value, currency, coupon, items, subscribe</td></tr>
+    <tr><td>form_start / form_error / sample_request / sample_ineligible</td><td>Sampling flow</td><td>status, fields, city, flavour, utm</td></tr>
+    <tr><td>generate_lead</td><td>Drop waitlist</td><td>lead_type, utm_source</td></tr>
+    <tr><td>store_search / cta_click</td><td>Store locator</td><td>area, flavour, qty, results, recommendation</td></tr>
+    <tr><td>add_to_calendar / calendar_filter</td><td>Launch calendar</td><td>launch_id, filter</td></tr>
+  </tbody></table>
+
+  <h2>8. KPIs</h2>
+  <div class="grid3">
+    <div class="card"><h3>Acquisition</h3><p class="note">Visitor → begin_checkout rate by hero variant; cost per sample household; CAC by first-touch source.</p></div>
+    <div class="card"><h3>Conversion &amp; margin</h3><p class="note">AOV, box-size mix, subscription attach rate, offer redemption rate and contribution margin per order.</p></div>
+    <div class="card"><h3>Retention</h3><p class="note">Sample → first box within 30 days, 60-day repeat rate, subscription churn, retail rate of sale per stockist.</p></div>
+  </div>
+  <p class="note" style="margin-top:20px">All figures, targets and stockists are synthetic and illustrative. Makhmo is a fictional brand created for a marketing portfolio; it is not affiliated with any real company.</p>
+</div></section>
+</main>
+<!--FOOTER-->
+<footer><div class="wrap">
+<p><strong>makhmo</strong> · roasted makhana (fox nut) snacks — a <strong>fictional brand</strong> created as a marketing portfolio project by Yash Sarkar. Not a real company; nothing is for sale and no payments or personal data leave your browser.</p>
+<p>All prices, costs, nutrition figures, stockists and launch dates are <strong>synthetic</strong> and for demonstration only. City coordinates are approximate public centroids. Code: MIT licence · <a href="https://github.com/yashsarkar1806-creator/makhmo-snacks-landing">source on GitHub</a></p>
+</div></footer>
+<!--/FOOTER-->
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/brief.js"></script>
+</body>
+</html>

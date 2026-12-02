@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find Makhmo in store or online: retail vs DTC locator (fictional brand)</title>
+<meta name="description" content="Retail-vs-DTC store locator for Makhmo, a fictional makhana snack brand: synthetic stockists, flavour availability, shelf vs online price per pouch and an honest store-or-online recommendation.">
+<link rel="canonical" href="https://yashsarkar1806-creator.github.io/makhmo-snacks-landing/stores.html">
+<meta property="og:title" content="Makhmo store locator: retail vs DTC (fictional brand)">
+<meta property="og:image" content="https://yashsarkar1806-creator.github.io/makhmo-snacks-landing/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--HEADER-->
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept: Makhmo is a <strong>fictional brand</strong> and all prices, stockists and numbers are synthetic. Built by Yash Sarkar · <a href="?debug=1">view with dataLayer inspector</a></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" data-keep-params><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#e2552f"/><circle cx="14" cy="17" r="5" fill="#fff7ea"/><circle cx="24" cy="14" r="4" fill="#fff7ea"/><circle cx="23" cy="25" r="6" fill="#fff7ea"/></svg><span>makhmo</span></a>
+<nav class="nav-links" aria-label="Main"><a href="index.html" data-keep-params>Shop</a><a href="stores.html" data-keep-params aria-current="page">Find in store</a><a href="launch.html" data-keep-params>Launch calendar</a><a href="brief.html" data-keep-params>GTM brief</a></nav>
+<div class="market-switch" role="group" aria-label="Market"><button type="button" data-market-btn="IN">₹ IN</button><button type="button" data-market-btn="AU">A$ AU</button></div>
+</div></header>
+<!--/HEADER-->
+<main id="main">
+<section><div class="wrap">
+  <div class="section-head"><span class="eyebrow">Retail vs DTC</span><h2 style="margin-top:10px">Find Makhmo near you, or decide it's cheaper online</h2>
+  <p>Stockists below are <strong>synthetic</strong> (fictional store names placed near real city centres). The logic compares shelf price, distance and how many pouches you want against our online box price, then recommends a channel. That way retail and DTC work together instead of competing.</p></div>
+  <div class="locator">
+    <form id="loc-form" class="card" novalidate>
+      <label class="f" for="loc-code"><span class="mk-postcode">Pincode</span></label>
+      <input id="loc-code" type="text" inputmode="numeric" placeholder="700019">
+      <span class="err" id="loc-code-err"></span>
+      <label class="f" for="loc-city">…or pick a city</label>
+      <select id="loc-city"></select>
+      <div class="form-grid" style="margin-top:10px">
+        <div><label class="f" for="loc-flavour">Flavour</label><select id="loc-flavour"></select></div>
+        <div><label class="f" for="loc-qty">Pouches you want</label><input id="loc-qty" type="number" min="1" max="48" value="2"></div>
+        <div><label class="f" for="loc-radius">Within</label><select id="loc-radius"><option value="5">5 km</option><option value="10">10 km</option><option value="25" selected>25 km</option><option value="50">50 km</option></select></div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+        <button class="btn" type="submit">Search</button>
+        <button class="btn ghost" type="button" id="loc-geo">Use my location</button>
+      </div>
+      <p class="note" id="loc-geo-msg" aria-live="polite"></p>
+    </form>
+    <div aria-live="polite">
+      <div id="loc-advice"></div>
+      <div class="map" id="loc-map" role="img" aria-label="Schematic map of nearby stockists"></div>
+      <p class="note">Schematic map: positions are relative to your search point, not to scale with real streets.</p>
+    </div>
+  </div>
+  <h3 style="margin-top:26px">Stockists <span class="note" id="loc-count"></span></h3>
+  <ul class="store-list" id="loc-list"></ul>
+</div></section>
+</main>
+<!--FOOTER-->
+<footer><div class="wrap">
+<p><strong>makhmo</strong> · roasted makhana (fox nut) snacks — a <strong>fictional brand</strong> created as a marketing portfolio project by Yash Sarkar. Not a real company; nothing is for sale and no payments or personal data leave your browser.</p>
+<p>All prices, costs, nutrition figures, stockists and launch dates are <strong>synthetic</strong> and for demonstration only. City coordinates are approximate public centroids. Code: MIT licence · <a href="https://github.com/yashsarkar1806-creator/makhmo-snacks-landing">source on GitHub</a></p>
+</div></footer>
+<!--/FOOTER-->
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/stores.js"></script>
+</body>
+</html>
